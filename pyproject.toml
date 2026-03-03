@@ -1,0 +1,27 @@
+[project]
+name = "autoapply"
+version = "0.1.0"
+description = "Automated job search + resume tailoring pipeline"
+authors = [{name = "aham"}]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "python-multipart",
+    "pydantic>=2.0",
+    "requests",
+    "python-docx",
+    "pypdf",
+    "nltk",
+    "beautifulsoup4",
+    "openai>=1.0.0",
+    "tqdm",
+    "python-dateutil"
+]
+
+[project.scripts]
+autoapply-pipeline = "autoapply.scripts.run_pipeline:main"
+
+[tool.setuptools.packages.find]
+include = ["autoapply", "autoapply.*"]

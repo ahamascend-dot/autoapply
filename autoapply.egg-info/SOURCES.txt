@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+autoapply/__init__.py
+autoapply/config.py
+autoapply/generator.py
+autoapply/job_sources.py
+autoapply/models.py
+autoapply/resume_parser.py
+autoapply/tailoring.py
+autoapply.egg-info/PKG-INFO
+autoapply.egg-info/SOURCES.txt
+autoapply.egg-info/dependency_links.txt
+autoapply.egg-info/entry_points.txt
+autoapply.egg-info/requires.txt
+autoapply.egg-info/top_level.txt

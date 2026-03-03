@@ -1,0 +1,12 @@
+Alex Taylor
+alex.taylor@example.com | 555-123-4567 | New York, NY
+Product leader with 8+ years building AI-powered SaaS platforms across HR tech and fintech.
+
+Experience
+- Built job-matching engine at TalentFlow increasing qualified applicants by 42% using NLP + vector search.
+- Led 12-person cross-functional team at FinOptic delivering analytics platform to 200 enterprise clients.
+- Drove partnerships with LinkedIn Recruiter API and Workday to automate sourcing and scheduling.
+- Designed growth experiments (pricing, onboarding) that lifted ARR by $4.2M YoY.
+
+Skills
+Product strategy, AI/ML, Python, FastAPI, React, Postgres, Prompt engineering, GTM leadership, People management
